@@ -7,7 +7,7 @@ I am building **AgriGirl**, a personal brand and movement that blends geospatial
 🎓 MSc in Agriculture (GIS & Precision Ag) | BSc in Agricultural Economics  
 📡 Specializing in: Raster Analysis, NDVI/NDRE, UAV Mapping, GeoAI, and Climate Resilience
 
----
+
 
 ## 🔬 Featured Projects
 
@@ -23,7 +23,7 @@ I am building **AgriGirl**, a personal brand and movement that blends geospatial
 - **Missouri Population Density Map (2020)**  
   Thematic cartography using Census block group data and UTM projections.
 
----
+
 
 ## 🛠️ Tools & Technologies
 
@@ -59,7 +59,7 @@ I am building **AgriGirl**, a personal brand and movement that blends geospatial
 - Agri-IoT Concepts  
 - Sustainable & Climate-Smart Agriculture  
 
----
+
 
 ## 🌟 Additional Skills & Personal Qualities
 
@@ -81,7 +81,7 @@ I am building **AgriGirl**, a personal brand and movement that blends geospatial
 - Adaptability & Quick Learning  
 - Collaborative Team Player  
 
----
+
 
 ## 🗣️ Outreach & Recognition
 
@@ -100,5 +100,6 @@ I am building **AgriGirl**, a personal brand and movement that blends geospatial
 - 💻 GitHub: [@agrigirl](https://github.com/agrigirl)
 - 📧 Email: agrigirlkamana@gmail.com
 
+---
 
 Let’s build a more sustainable future — one pixel at a time 🌱
